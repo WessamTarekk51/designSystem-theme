@@ -1,0 +1,21 @@
+
+
+div{
+  width: 100vw;
+  height: 100vh;
+  background: var(--primary);
+}
+.btn {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: var(--color-bg);
+  color: var(--color-text);
+  transition: 0.2s;
+  margin: 1vw;
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
